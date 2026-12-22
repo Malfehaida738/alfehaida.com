@@ -87,3 +87,15 @@ video.pic{max-width:860px;background:#000}
 .foot a{color:inherit;display:inline-block;padding-block:8px}
 .foot :focus-visible{outline-color:#fff;box-shadow:none}
 .foot .last{margin-top:18px;border-top:1px solid #ffffff80;padding-top:10px}
+.form{display:grid;gap:22px;max-width:640px;margin-top:22px}
+.form label{display:block;font-weight:600;font-size:1.0625rem;margin-bottom:6px}
+.form input:not([type=checkbox]),.form textarea{display:block;width:100%;min-height:48px;padding:10px 14px;border:2px solid #7d5f69;border-radius:6px;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--f),Tahoma,sans-serif}
+.form textarea{min-height:190px;resize:vertical}
+.form div [aria-invalid=true][aria-invalid]{border-color:var(--deep);border-width:3px}
+.hint{margin:0 0 6px;font-size:.9375rem}
+.er{margin:6px 0 0;color:var(--deep);font-weight:600}
+.er:empty,.state:empty{display:none}
+.state{max-width:640px;margin-top:20px;padding:14px 18px;border:2px solid var(--deep);border-radius:6px;font-weight:600}
+.trap{display:none}
+.form .btn{justify-self:start}
+.mail{display:inline-block;padding:6px 0;font-size:1.25rem;font-weight:600}
