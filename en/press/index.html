@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For press and organizers | Mohammed Al-Fehaida</title>
+<meta name="description" content="A short bio of Mohammed Al-Fehaida for journalists and event organizers, ready to copy and publish.">
+<link rel="canonical" href="https://alfehaida.com/en/press/">
+<link rel="alternate" hreflang="ar" href="https://alfehaida.com/press/">
+<link rel="alternate" hreflang="en" href="https://alfehaida.com/en/press/">
+<link rel="alternate" hreflang="x-default" href="https://alfehaida.com/press/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="For press and organizers | Mohammed Al-Fehaida">
+<meta property="og:description" content="A short bio of Mohammed Al-Fehaida for journalists and event organizers, ready to copy and publish.">
+<meta property="og:url" content="https://alfehaida.com/en/press/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=IBM+Plex+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="btn skip" href="#main">Skip to main content</a>
+<header class="top">
+<nav aria-label="Main menu"><ul>
+<li><a href="/en/">Home</a></li><li><a href="/en/articles/">Articles</a></li><li><a href="/en/addons/">NVDA add-ons</a></li><li><a href="/en/career/">My career</a></li><li><a href="/en/press/" aria-current="page">For press and organizers</a></li><li><a href="/en/contact/">Contact</a></li><li><a href="/press/" hreflang="ar" lang="ar" dir="rtl">العربية</a></li>
+</ul></nav>
+</header>
+
+<main id="main" tabindex="-1">
+<div class="band head"><div class="in"><h1>For press and organizers</h1>
+<p>Journalists and event organizers are welcome to copy this text as it is:</p></div></div>
+<div class="band"><div class="in stack">
+<p id="bio" style="border-block:1px solid var(--line);padding-block:18px">Mohammed Al-Fehaida is a Qatari opinion writer and Senior Media Coordinator at the Ministry of Communications and Information Technology. He is a member of the Qatar Cultural Center for the Blind and previously served as Media and Publications Officer at Mada Qatar Assistive Technology Center. He writes about digital accessibility for Al-Sharq newspaper, uses the NVDA and VoiceOver screen readers, and develops free add-ons for NVDA.</p>
+<p><button class="btn" type="button" id="copybio" data-goatcounter-click="click-copy-bio" data-goatcounter-title="ضغطة: نسخ النبذة">Copy bio</button></p>
+<p role="status" id="msgbio"></p>
+</div></div>
+</main>
+
+<footer class="band deep" style="padding-block:36px"><div class="in stack">
+<h2 style="font-size:1.3rem">Accessibility on this website</h2>
+<p>This website was designed with WCAG 2.2 as its guide: ordered headings, full keyboard navigation, and clear contrast between text and background. If you run into a barrier here, please let me know by email.</p>
+<p>The site counts visits and clicks on links and buttons with GoatCounter, without using cookies.</p>
+</div></footer>
+<script>
+{
+const copy=(btn,out,text,ok)=>{const b=document.getElementById(btn),m=document.getElementById(out);
+b.addEventListener('click',async()=>{m.textContent='';try{await navigator.clipboard.writeText(text());m.textContent=ok}catch{m.textContent='Copying failed. The text is just above the button, so you can select and copy it.'}})};
+copy('copybio','msgbio',()=>document.getElementById('bio').textContent,'Bio copied.');
+}
+</script>
+<script data-goatcounter="https://alfehaida.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

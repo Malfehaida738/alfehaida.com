@@ -14,46 +14,20 @@
 <meta property="og:title" content="محمد الفهيدة">
 <meta property="og:description" content="الموقع الشخصي لمحمد الفهيدة: كاتب رأي ومنسق إعلامي من قطر. مقالات عن النفاذ الرقمي (Accessibility) وإضافات مجانية لقارئ الشاشة NVDA.">
 <meta property="og:url" content="https://alfehaida.com/">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#170d11);--ink:light-dark(#1c1216,#fbf3ee);--field:light-dark(#ffc629,#4a0c20);--deep:light-dark(#6b0f2b,#ffc629);--ondeep:light-dark(#fff,#1c1216);--dome:light-dark(#ffd95e,#ffc629);--domelow:light-dark(#d99a00,#c98a00);--hollow:light-dark(#eab000,#3a0818);--shade:light-dark(#b87d00,#26040f);--line:light-dark(#8a6f77,#a78c94)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.8 "IBM Plex Sans Arabic",Tahoma,Arial,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Alexandria,Tahoma,Arial,sans-serif;line-height:1.35;margin:0}
-h1{font-size:clamp(2.25rem,6vw,3.25rem);font-weight:700}h2{font-size:clamp(1.7rem,4vw,2.3rem);font-weight:700}h3{font-size:1.3rem;font-weight:500}
-p{margin:0;max-width:68ch}ul,ol{margin:0;padding:0;list-style:none}
-a{color:var(--deep);text-underline-offset:.25em}
-:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 3px var(--bg)}
-.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}.in{max-width:1160px;margin-inline:auto}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:8px 22px;border:2px solid var(--deep);border-radius:6px;background:var(--deep);color:var(--ondeep);font:600 1.0625rem/1.4 "IBM Plex Sans Arabic",Tahoma,sans-serif;text-decoration:none;cursor:pointer}
-.btn:hover{text-decoration:underline}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
-<style>
-.skip{position:absolute;inset-inline-start:16px;top:-100px;z-index:2}.skip:focus{top:12px}
-.top{background:var(--field)}
-.top nav{padding:12px max(5vw,16px)}
-.top nav ul{max-width:1160px;margin-inline:auto;display:flex;flex-wrap:wrap;gap:4px 28px}
-.top nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);font-weight:600}
-.hero{display:grid;gap:clamp(28px,5vw,56px);padding:clamp(20px,4vw,48px) max(5vw,16px) clamp(40px,6vw,72px)}
-.hero>*{width:100%;max-width:1160px;margin-inline:auto}
-.hero svg{display:block;width:100%;height:auto}
-.hero p{font-size:1.25rem;line-height:1.7;margin-top:10px}
-.me{display:flex;flex-wrap:wrap;align-items:center;gap:22px 36px}.me>div{flex:1 1 300px}
-.me img{width:clamp(140px,22vw,210px);height:auto;border-radius:50%;border:4px solid var(--ink)}
-.cap{font-size:.95rem!important}
-</style>
 <a class="btn skip" href="#main">انتقل إلى المحتوى الرئيسي</a>
 <header class="top">
-<nav aria-label="أقسام الموقع"><ul>
-<li><a href="#about">عن محمد</a></li><li><a href="#articles">المقالات</a></li><li><a href="#addons">إضافات NVDA</a></li><li><a href="#contact">التواصل</a></li><li><a href="en/" hreflang="en" lang="en" dir="ltr">English</a></li>
+<nav aria-label="القائمة الرئيسية"><ul>
+<li><a href="/" aria-current="page">الرئيسية</a></li><li><a href="/articles/">المقالات</a></li><li><a href="/addons/">إضافات <span lang="en" dir="ltr">NVDA</span></a></li><li><a href="/career/">مسيرتي</a></li><li><a href="/press/">للصحفيين والمنظمين</a></li><li><a href="/contact/">التواصل</a></li><li><a href="/en/" hreflang="en" lang="en" dir="ltr">English</a></li>
 </ul></nav>
-<div class="hero">
+</header>
+
+<main id="main" tabindex="-1">
+<div class="field hero">
 <div>
 <svg viewBox="-60 -56 1020 292" role="img" aria-label="اسم محمد مكتوبًا بنقاط برايل كبيرة بارزة">
 <defs>
@@ -70,143 +44,24 @@ a{color:var(--deep);text-underline-offset:.25em}
 <p class="cap" aria-hidden="true">«محمد» بطريقة برايل، وتُقرأ من اليسار إلى اليمين</p>
 </div>
 <div class="me">
-<img src="mohammed-smiling.jpg" width="440" height="440" alt="محمد الفهيدة يضحك وينظر إلى الأسفل، بثوب أبيض وغترة بيضاء وعقال أسود">
+<img src="/mohammed-smiling.jpg" width="440" height="440" alt="محمد الفهيدة يضحك وينظر إلى الأسفل، بثوب أبيض وغترة بيضاء وعقال أسود">
 <div>
 <h1>محمد الفهيدة</h1>
-<p>كاتب رأي ومنسق إعلامي من قطر، ومطوّر إضافات لقارئ الشاشة <span lang="en" dir="ltr">NVDA</span>. أكتب وأعمل من أجل عالم رقمي يستخدمه الجميع باستقلالية.</p>
+<p>شاب قطري أعمل منسقًا إعلاميًا أول في وزارة الاتصالات وتكنولوجيا المعلومات، وأكتب مقالات الرأي في صحيفة الشرق، وأنا عضو في المركز القطري الثقافي للمكفوفين.</p>
+<p>أستخدم قارئي الشاشة <span lang="en" dir="ltr">NVDA</span> و<span lang="en" dir="ltr">VoiceOver</span> كل يوم، وأعرف كيف يمنع زر بلا اسم شخصًا من إنجاز معاملته بنفسه. لذلك أكتب عن النفاذ الرقمي <span lang="en" dir="ltr">(Accessibility)</span>، وأطوّر إضافات مجانية لقارئ الشاشة <span lang="en" dir="ltr">NVDA</span>.</p>
+<p>أكتب وأعمل من أجل عالم رقمي يستخدمه الجميع باستقلالية.</p>
 </div>
 </div>
 </div>
-</header>
-
-<main id="main" tabindex="-1">
-<style>
-#main:focus{outline:none}
-.two{display:grid;gap:36px clamp(32px,6vw,88px)}
-@media(min-width:860px){.two{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
-.stack>*+*{margin-top:18px}
-</style>
-<section class="band" id="about" aria-labelledby="h-about"><div class="in two">
-<div class="stack">
-<h2 id="h-about">عن محمد</h2>
-<p>أنا محمد الفهيدة، شاب قطري أعمل منسقًا إعلاميًا أول في وزارة الاتصالات وتكنولوجيا المعلومات، وأكتب مقالات الرأي في صحيفة الشرق، وأنا عضو في المركز القطري الثقافي للمكفوفين.</p>
-<p>بدأت علاقتي بالإعلام مبكرًا، حين شاركت في تقديم برنامج الأطفال «كوكبنا الصغير» على تلفزيون قطر، ثم درست الإعلام في جامعة قطر. وبعد تخرجي عملت ثماني سنوات في مركز مدى للتكنولوجيا المساعدة مسؤولًا للإعلام والنشر، من 2016 إلى 2024. وأجيد أيضًا تقديم التعليق الصوتي بلغتين.</p>
-<p>أستخدم قارئي الشاشة <span lang="en" dir="ltr">NVDA</span> و<span lang="en" dir="ltr">VoiceOver</span> كل يوم، وأعرف كيف يمنع زر بلا اسم شخصًا من إنجاز معاملته بنفسه. وأجرّب تطبيقات الهاتف الجوال لأرى مدى توافقها مع قارئ الشاشة <span lang="en" dir="ltr">VoiceOver</span>. لذلك أكتب عن النفاذ الرقمي <span lang="en" dir="ltr">(Accessibility)</span>، وأطوّر إضافات مجانية لقارئ الشاشة <span lang="en" dir="ltr">NVDA</span>.</p>
-</div>
-<div class="stack">
-<h3>نبذة قصيرة للنشر</h3>
-<p>للصحفيين ومنظمي الفعاليات، يمكنكم نسخ هذا النص كما هو:</p>
-<p id="bio" style="border-block:1px solid var(--line);padding-block:18px">محمد الفهيدة كاتب رأي قطري، يعمل منسقًا إعلاميًا أول في وزارة الاتصالات وتكنولوجيا المعلومات، وهو عضو في المركز القطري الثقافي للمكفوفين. عمل سابقًا مسؤولًا للإعلام والنشر في مركز مدى للتكنولوجيا المساعدة. يكتب في صحيفة الشرق عن النفاذ الرقمي <span lang="en" dir="ltr">(Accessibility)</span>، ويستخدم قارئي الشاشة <span lang="en" dir="ltr">NVDA</span> و<span lang="en" dir="ltr">VoiceOver</span>، ويطوّر إضافات مجانية لقارئ <span lang="en" dir="ltr">NVDA</span>.</p>
-<p><button class="btn" type="button" id="copybio" data-goatcounter-click="click-copy-bio" data-goatcounter-title="ضغطة: نسخ النبذة">انسخ النبذة</button></p>
-<p role="status" id="msgbio"></p>
-</div>
-</div></section>
-
-<style>
-.story{background:var(--field)}
-.say{font:700 clamp(1.7rem,4.6vw,2.7rem)/1.45 Alexandria,Tahoma,sans-serif;margin:22px 0 26px;max-width:none}
-.three{display:grid;gap:14px 28px;margin-top:30px}
-@media(min-width:700px){.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.three li{border-top:3px solid var(--ink);padding-top:12px;font:500 1.25rem/1.6 Alexandria,Tahoma,sans-serif}
-</style>
-<section class="band story" id="story" aria-labelledby="h-story"><div class="in">
-<h2 id="h-story">من هنا بدأت: مجلة «عيون شبابية»</h2>
-<p class="say">النفاذ الرقمي حق، لا امتياز.</p>
-<p>بدأ اهتمامي بالنفاذ الرقمي <span lang="en" dir="ltr">(Accessibility)</span> وأنا طالب في جامعة قطر. كان مشروع تخرجي مع زملائي مجلة اسمها «عيون شبابية»، وأصدرناها بثلاث نسخ حتى يقرأها كل شخص بالطريقة التي تناسبه. وأردنا أن تصل منها إلى الناس هذه الرسالة.</p>
-<ul class="three"><li>نسخة صوتية</li><li>نسخة بطريقة برايل</li><li>نسخة إلكترونية</li></ul>
-</div></section>
-
-<style>
-.deep{background:var(--deep);color:var(--ondeep)}
-.time{margin-top:28px;display:grid;gap:26px clamp(28px,4vw,56px)}
-@media(min-width:760px){.time{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(min-width:760px){.time li:last-child{grid-column:1/-1}}
-.time b{display:block;font:700 1.7rem/1.4 Alexandria,Tahoma,sans-serif}
-</style>
-<section class="band deep" aria-labelledby="h-path"><div class="in">
-<h2 id="h-path">محطات من المسيرة</h2>
-<ul class="time">
-<li><b>2023</b>تخرجت من مركز قطر للقيادات في شهر مارس.</li>
-<li><b>2023</b>قدّمت افتتاح منتدى للجنة الوطنية لحقوق الإنسان عن الإعاقة، وشاركت فيه بورقة عمل.</li>
-<li><b>2018</b>حضرت مؤتمر <span lang="en" dir="ltr">ATIA</span> للتكنولوجيا المساعدة في أورلاندو بالولايات المتحدة.</li>
-<li><b>2016 – 2024</b>عملت مسؤولًا للإعلام والنشر في مركز مدى للتكنولوجيا المساعدة.</li>
-<li><b>2016</b>حصلت على بكالوريوس الإعلام من جامعة قطر، وكان مشروع تخرجي مجلة «عيون شبابية».</li>
-<li><b>2003 – 2004</b>شاركت في تقديم برنامج الأطفال «كوكبنا الصغير» على تلفزيون قطر.</li>
-<li><b>عريف حفل</b>قدّمت حفل افتتاح المؤتمر الدولي للإعاقة والتنمية.</li>
+<section class="band" aria-labelledby="h-go"><div class="in">
+<h2 id="h-go">أقسام الموقع</h2>
+<ul class="go" style="margin-top:24px">
+<li><a href="/articles/">المقالات</a><p>مقالاتي في صحيفة الشرق عن النفاذ الرقمي <span lang="en" dir="ltr">(Accessibility)</span>.</p></li>
+<li><a href="/addons/">إضافات <span lang="en" dir="ltr">NVDA</span></a><p>إضافات مجانية مفتوحة المصدر لقارئ الشاشة <span lang="en" dir="ltr">NVDA</span> على ويندوز.</p></li>
+<li><a href="/career/">مسيرتي</a><p>محطات من عملي، وقصة مجلة «عيون شبابية» التي بدأت منها.</p></li>
+<li><a href="/press/">للصحفيين والمنظمين</a><p>نبذة جاهزة للنسخ والنشر.</p></li>
+<li><a href="/contact/">التواصل</a><p>البريد الإلكتروني والهاتف وواتساب، وحساباتي في مواقع التواصل.</p></li>
 </ul>
-</div></section>
-
-<style>
-.arts a{display:inline-block;padding-block:8px}
-.arts li{display:grid;gap:2px 32px;padding-block:20px;border-top:1px solid var(--line)}
-@media(min-width:700px){.arts li{grid-template-columns:minmax(0,1fr) auto;align-items:baseline}}
-</style>
-<section class="band" id="articles" aria-labelledby="h-art"><div class="in stack">
-<h2 id="h-art">المقالات</h2>
-<p>سلسلة من أربعة مقالات نُشرت في صحيفة الشرق عن النفاذ الرقمي <span lang="en" dir="ltr">(Accessibility)</span> في ضوء القانون رقم 22 لسنة 2025.</p>
-<ol class="arts" style="margin-top:28px">
-<li><h3><a href="https://al-sharq.com/opinion/18/05/2026/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A8%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D8%A8%D8%B1%D8%A7%D9%8A%D9%84-%D9%81%D9%85%D9%86-%D9%8A%D8%B7%D8%A8%D9%82%D9%87" data-goatcounter-click="click-article-braille-law" data-goatcounter-title="ضغطة: مقال قانون بطريقة برايل">قانون بطريقة برايل.. فمن يطبّقه؟</a></h3><time datetime="2026-05-18">18 مايو 2026</time></li>
-<li><h3><a href="https://al-sharq.com/opinion/28/05/2026/%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D8%AC%D8%AF%D8%B1%D8%A7%D9%86-%D8%AA%D9%82%D9%81-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%83%D9%81%D9%8A%D9%81-%D9%88%D8%AD%D9%82%D9%88%D9%82%D9%87-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9" data-goatcounter-click="click-article-three-walls" data-goatcounter-title="ضغطة: مقال ثلاثة جدران">ثلاثة جدران تقف بين الكفيف وحقوقه الرقمية</a></h3><time datetime="2026-05-28">28 مايو 2026</time></li>
-<li><h3><a href="https://al-sharq.com/opinion/11/06/2026/%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D8%B3%D9%84%D8%A7%D8%AD-%D9%81%D9%8A-%D9%88%D8%AC%D9%87-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85" data-goatcounter-click="click-article-certificate" data-goatcounter-title="ضغطة: مقال شهادة الاعتماد">شهادة الاعتماد سلاح في وجه المستخدم</a></h3><time datetime="2026-06-11">11 يونيو 2026</time></li>
-<li><h3><a href="https://al-sharq.com/opinion/21/06/2026/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D9%88%D8%B9%D9%8A-%D8%A7%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D9%8A" data-goatcounter-click="click-article-awareness" data-goatcounter-title="ضغطة: مقال الوعي المؤسسي">قانون ذوي الإعاقة والوعي المؤسسي</a></h3><time datetime="2026-06-21">21 يونيو 2026</time></li>
-</ol>
-<p style="margin-top:28px"><a class="btn" href="https://al-sharq.com/opinion/writer/%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D9%81%D9%87%D9%8A%D8%AF%D9%87/1" data-goatcounter-click="click-all-articles" data-goatcounter-title="ضغطة: كل المقالات في الشرق">كل مقالاتي في موقع الشرق</a></p>
-</div></section>
-
-<style>
-.field{background:var(--field)}
-.adds{display:grid;gap:52px clamp(32px,6vw,88px);margin-top:36px}
-@media(min-width:860px){.adds{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.adds ul.f{list-style:disc;padding-inline-start:1.3em}
-.adds h4{margin-top:22px;margin-bottom:0;font:600 1.0625rem/1.6 "IBM Plex Sans Arabic",Tahoma,sans-serif}
-.keys li{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;padding-block:6px}
-kbd{font:600 1rem/1.4 Consolas,monospace;background:var(--bg);color:var(--ink);border:1px solid var(--ink);border-radius:5px;padding:4px 10px}
-.field a:not(.btn){color:var(--ink)}
-</style>
-<section class="band field" id="addons" aria-labelledby="h-add"><div class="in">
-<h2 id="h-add">إضافات NVDA</h2>
-<p style="margin-top:12px">إضافات مجانية مفتوحة المصدر لقارئ الشاشة <span lang="en" dir="ltr">NVDA</span> على ويندوز، مرخصة برخصة <span lang="en" dir="ltr">GPL</span>.</p>
-<div class="adds">
-<article class="stack" aria-labelledby="a1">
-<h3 id="a1"><span lang="en" dir="ltr">Typeless Access</span></h3>
-<p>تسهّل استخدام تطبيق الإملاء الصوتي <span lang="en" dir="ltr">Typeless</span>. الإصدار 1.0.1، ورسائلها المنطوقة بالعربية.</p>
-<ul class="f"><li>تعلن بدء الإملاء وتوقفه مع نغمة قصيرة.</li><li>تقرأ النص بعد كتابته، وتحفظ آخر نص لتقرأه أو تنسخه.</li><li>تسمّي الأزرار التي لا اسم لها، وتقرأ الإحصاءات.</li></ul>
-<h4>أبرز الاختصارات</h4>
-<ul class="keys"><li><kbd lang="en" dir="ltr">NVDA+Alt+L</kbd> قراءة آخر نص محفوظ</li><li><kbd lang="en" dir="ltr">NVDA+Alt+C</kbd> نسخ آخر نص محفوظ</li><li><kbd lang="en" dir="ltr">NVDA+Alt+E</kbd> قائمة بكل عناصر النافذة</li></ul>
-<p><a class="btn" href="https://github.com/Malfehaida738/typeless-access-nvda" data-goatcounter-click="click-addon-typeless" data-goatcounter-title="ضغطة: إضافة Typeless">صفحة Typeless Access على GitHub</a></p>
-</article>
-<article class="stack" aria-labelledby="a2">
-<h3 id="a2"><span lang="en" dir="ltr">LocalSend Access</span></h3>
-<p>تحسّن قراءة برنامج مشاركة الملفات <span lang="en" dir="ltr">LocalSend</span>. الإصدار 0.2.7، وتتطلب <span lang="en" dir="ltr">NVDA 2023.1</span> أو أحدث.</p>
-<ul class="f"><li>تسمّي الأزرار ومربعات الاختيار التي لا يقرؤها قارئ الشاشة.</li><li>تعرض الاستقبال والإرسال والإعدادات كعلامات تبويب حقيقية.</li><li>تضيف اختصارات للمهام الرئيسية.</li></ul>
-<h4>أبرز الاختصارات</h4>
-<ul class="keys"><li><kbd lang="en" dir="ltr">Alt+1</kbd> الاستقبال</li><li><kbd lang="en" dir="ltr">Alt+2</kbd> الإرسال</li><li><kbd lang="en" dir="ltr">Alt+R</kbd> البحث عن الأجهزة القريبة</li></ul>
-<p><a class="btn" href="https://github.com/Malfehaida738/localsend-access-nvda" data-goatcounter-click="click-addon-localsend" data-goatcounter-title="ضغطة: إضافة LocalSend">صفحة LocalSend Access على GitHub</a></p>
-</article>
-</div>
-</div></section>
-
-<section class="band" id="contact" aria-labelledby="h-con"><div class="in two">
-<div class="stack">
-<h2 id="h-con">التواصل</h2>
-<p>للاستفسار عن المقالات أو الإضافات، أو لاقتراح برنامج يحتاج إلى تحسين مع قارئ الشاشة، تواصل معي بالبريد الإلكتروني أو الهاتف أو واتساب.</p>
-</div>
-<div class="stack">
-<h3>البريد الإلكتروني</h3>
-<p><a href="mailto:malfehaida@gmail.com" data-goatcounter-click="click-email" data-goatcounter-title="ضغطة: رابط البريد" lang="en" dir="ltr" style="font-size:1.35rem;font-weight:600;overflow-wrap:anywhere;display:inline-block;padding-block:6px">malfehaida@gmail.com</a></p>
-<p><button class="btn" type="button" id="copy" data-goatcounter-click="click-copy-email" data-goatcounter-title="ضغطة: نسخ البريد">انسخ البريد الإلكتروني</button></p>
-<p role="status" id="msg"></p>
-<h3>الهاتف وواتساب</h3>
-<p><a href="tel:+97433366673" data-goatcounter-click="click-phone" data-goatcounter-title="ضغطة: رقم الهاتف" aria-label="اتصال على الرقم ‎+974 3336 6673" style="font-size:1.35rem;font-weight:600;display:inline-block;padding-block:6px"><span dir="ltr">+974 3336 6673</span></a></p>
-<p><a class="btn" href="https://wa.me/97433366673" data-goatcounter-click="click-whatsapp" data-goatcounter-title="ضغطة: واتساب">راسلني على واتساب</a></p>
-<h3>حساباتي</h3>
-<ul>
-<li><a rel="me" href="https://x.com/_moh974_" data-goatcounter-click="click-x" data-goatcounter-title="ضغطة: حساب X" style="font-size:1.15rem;font-weight:600;display:inline-block;padding-block:8px">حسابي في <span lang="en" dir="ltr">X</span> (تويتر سابقًا)</a></li>
-<li><a rel="me" href="https://www.facebook.com/mhmd.alfhydh" data-goatcounter-click="click-facebook" data-goatcounter-title="ضغطة: حساب فيسبوك" style="font-size:1.15rem;font-weight:600;display:inline-block;padding-block:8px">حسابي في فيسبوك</a></li>
-<li><a rel="me" href="https://www.instagram.com/malfehaida" data-goatcounter-click="click-instagram" data-goatcounter-title="ضغطة: حساب إنستغرام" style="font-size:1.15rem;font-weight:600;display:inline-block;padding-block:8px">حسابي في إنستغرام</a></li>
-<li><a rel="me" href="https://www.linkedin.com/in/mohammed-al-fehaida-091496136/" data-goatcounter-click="click-linkedin" data-goatcounter-title="ضغطة: حساب لينكدإن" style="font-size:1.15rem;font-weight:600;display:inline-block;padding-block:8px">حسابي في لينكدإن</a></li>
-</ul>
-</div>
 </div></section>
 </main>
 
@@ -216,12 +71,7 @@ kbd{font:600 1rem/1.4 Consolas,monospace;background:var(--bg);color:var(--ink);b
 <p>يحسب الموقع عدد الزيارات والضغطات على الروابط والأزرار عبر خدمة <span lang="en" dir="ltr">GoatCounter</span>، دون ملفات تعريف الارتباط (الكوكيز).</p>
 </div></footer>
 <script>
-{
-const copy=(btn,out,text,ok)=>{const b=document.getElementById(btn),m=document.getElementById(out);
-b.addEventListener('click',async()=>{m.textContent='';try{await navigator.clipboard.writeText(text());m.textContent=ok}catch{m.textContent='تعذّر النسخ. النص مكتوب فوق الزر ويمكنك تحديده ونسخه.'}})};
-copy('copy','msg',()=>'malfehaida@gmail.com','تم نسخ البريد الإلكتروني.');
-copy('copybio','msgbio',()=>document.getElementById('bio').textContent,'تم نسخ النبذة.');
-}
+{const m={'#articles':'articles/','#addons':'addons/','#contact':'contact/','#story':'career/'}[location.hash];if(m)location.replace(m)}
 </script>
 <script data-goatcounter="https://alfehaida.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
