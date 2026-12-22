@@ -62,6 +62,7 @@ h1,h2{color:var(--deep)}
 .me h1{margin-bottom:6px}
 .hero .me p{font-size:1.125rem;line-height:1.8}
 .pic{display:block;width:100%;height:auto;border-radius:8px}
+video.pic{max-width:860px;background:#000}
 .feat{background:var(--field)}
 .feat .two{align-items:center}
 .go{display:grid;gap:8px clamp(28px,4vw,56px);margin-top:24px}
