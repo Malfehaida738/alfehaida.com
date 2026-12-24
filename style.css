@@ -64,7 +64,8 @@ h1,h2{color:var(--deep)}
 .pic{display:block;width:100%;height:auto;border-radius:8px}
 .art p{font-size:1.125rem;line-height:1.95}
 .more{border-top:1px solid var(--line);padding-top:20px;margin-top:36px!important}
-.feat h3 a,.more a,.feat .two p a:not(.btn){display:inline-block;padding:4px 0}
+.news{margin-top:32px}
+.feat h3 a,.more a,.news a,.feat .two p a:not(.btn){display:inline-block;padding:4px 0}
 audio{display:block;width:100%;max-width:560px}
 .stack h4{margin:22px 0 0;font:600 1.0625rem/1.6 var(--f),Tahoma,sans-serif}
 video.pic{max-width:860px;background:#000}
